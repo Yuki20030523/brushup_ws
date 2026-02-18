@@ -1,0 +1,20 @@
+<robot name="crawler">
+  <link name="base_link"/>
+  
+ 
+  <joint name="body_joint" type="fixed">
+    <parent link="base_link"/>
+    <child  link="body_link"/>
+  </joint>
+  <link name="body_link">
+    <visual>
+      <geometry>
+        <mesh filename="package://crawler_urdf/stl/crawler_1.stl" />
+      </geometry>
+      <origin xyz="-0.1 0 0.080" rpy="0 0 0"/>
+        <material name="gray">
+        <color rgba="0.6 0.6 0.6 1.0"/>
+      </material>
+    </visual>
+  </link>
+</robot>

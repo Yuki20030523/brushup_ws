@@ -1,0 +1,38 @@
+local_planner:
+  ros__parameters:
+    # camera_Angle: 54.476598
+    # camera_height: 0.39
+    camera_Angle: 238.0
+    camera_h: 500.0
+    sim: 0
+    sensor_: 0.0
+    angle_x: 6.0
+    angle_y: -83.0
+    angle_z: 176.0
+    # angle_x: 0.0
+    # angle_y: 0.0
+    # angle_z: 0.0
+    camera_height: 1.24
+    mode: 1
+    #ここから追加
+    robo_yaw_offset_deg: 180.0
+    robo_yaw_offset_deg: 180.0
+    #ここまで追加
+
+    point_topic: /cloud_registered
+    gng_main_frame_id: "map"
+    gng_crop_frame_id: "map_body"
+
+    gng_crop_min_x: 0.6 #0.6
+    gng_crop_max_x: 2.0 #2.0
+    gng_crop_min_y: -1.5
+    gng_crop_max_y: 1.5
+    gng_crop_min_z: -2.0
+    gng_crop_max_z: 2.0
+
+    robot_size: 0.55 #0.55
+
+    w_F1: 0.0
+    w_F2: 1.0
+    w_F3: 0.0
+    w_F4: 1.1

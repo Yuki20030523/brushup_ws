@@ -1,0 +1,12 @@
+test_node:
+  ros__parameters:
+    param1: -40.0 # camera angle
+    param2: 700.0 # camera height
+    #param3: "ok" # string
+    #param4: true # bool
+    #param5: [10,20] # byte array，","で要素を区切るのでこの場合2つの要素
+    #param6: [true, false, false] # bool array, 3つ以上ももちろんok
+    #param7: [30] # interger array, 要素が1個の場合の書き方
+    #param8: [20.0, 30.0, 40.0, 50.0] # double array
+    #param9: ["ok", "ng", "hoge", "really?"] # string array
+    

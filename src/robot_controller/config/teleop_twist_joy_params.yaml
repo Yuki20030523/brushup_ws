@@ -1,0 +1,31 @@
+teleop_twist_joy_node:
+    ros__parameters:
+        # スティック番号は、ゲームパッドの
+        # 左スティックの左右が0、上下が1
+        # 右スティックの左右が2、上下が3
+        # 並進速度を出力する時のスティック番号
+        axis_linear:
+            x: 1
+        # 通常時の並進速度[m/sec]
+        scale_linear:
+            x: 0.5
+        # ターボ時の並進速度[m/sec]
+        scale_linear_turbo:
+            x: 0.8
+        # 回転速度を出力する時のスティック番号
+        axis_angular:
+            yaw: 0
+        # 通常時の回転速度[rad/sec]
+        scale_angular:
+            yaw: 0.5
+        # ターボ時の回転速度[rad/sec]
+        scale_angular_turbo:
+            yaw: 1.0
+        # ボタン番号は、ゲームパッドのボタンの順序で、
+        # データ形式上配列のため、0から始まり、
+        # ゲームパッドのボタンの最小番号が1番から記述されている場合は、
+        # 1番が0に相当する。なので、2番は1になる。
+        # 通常速度を出力する時のボタン番号
+        enable_button: 0
+        # ターボ速度を出力する時のボタン番号
+        enable_turbo_button: 1

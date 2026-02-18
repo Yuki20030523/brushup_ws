@@ -1,0 +1,45 @@
+/**:
+    ros__parameters:
+        common:
+            lid_topic:  "/livox/lidar"
+            imu_topic:  "imu"
+            time_sync_en: false
+            time_offset_lidar_to_imu: 0.0
+
+        preprocess:
+            lidar_type: 4               # 0: custom/raw pointcloud (Kinect用)
+            scan_line: 1                # Kinectはスキャンライン構造が無いので1
+            blind: 0.1                  # Kinectに合わせて狭く（近接ノイズカット）
+            timestamp_unit: 3          # 3: sec (ROS2標準)
+            scan_rate: 30              # Kinect点群の実際のフレームレート
+
+        mapping:
+            acc_cov: 0.05
+            gyr_cov: 0.01
+            b_acc_cov: 0.0002
+            b_gyr_cov: 0.00003
+            fov_degree: 90.0            # KinectのFOV（水平視野）
+            det_range: 5.0               # Kinectの最大距離（メートル）
+            extrinsic_est_en: false
+            filter_size_surf: 0.5
+            filter_size_map: 0.5
+            extrinsic_T: [0.0, 0.0, 0.0]
+            extrinsic_R: [1.0, 0.0, 0.0,
+                            0.0, 1.0, 0.0,
+                            0.0, 0.0, 1.0]
+
+        publish:
+            path_en: true
+            scan_publish_en: true
+            dense_publish_en: true
+            scan_bodyframe_pub_en: true
+
+        map_file_path: "/root/ros2_ws/src/FAST_LIO/PCD/kinect_result.pcd"
+
+        pcd_save:
+            pcd_save_en: false
+            interval: -1
+
+        traj_save:
+            traj_save_en: false
+            traj_file_path: "/root/ros2_ws/src/FAST_LIO/traj/kinect_trajectory.txt"
